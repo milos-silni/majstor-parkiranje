@@ -1,0 +1,4 @@
+-keepattributes *Annotation*, InnerClasses
+-keepclassmembers class rs.majstor.parkiranje.data.** { *** Companion; }
+-keepclasseswithmembers class rs.majstor.parkiranje.data.** { kotlinx.serialization.KSerializer serializer(...); }
+-dontwarn org.osmdroid.**
